@@ -1,1 +1,1 @@
-Welcome to the zse-docs-gh wiki!
+Witam w moim repozytorium
